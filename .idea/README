@@ -1,0 +1,33 @@
+PROGRAM MENGHITUNG LUAS DAN KELILING LINGKARAN
+
+DESKRIPSI:
+
+Program ini merupakan aplikasi Java sederhana yang digunakan untuk menghitung luas dan keliling lingkaran berdasarkan input jari-jari (radius) yang dimasukkan oleh pengguna.
+Program ini dibuat menggunakan bahasa pemrograman Java dan dapat dijalankan di IntelliJ IDEA atau IDE Java lainnya.
+
+FUNGSI KODE:
+Menerima input jari-jari lingkaran dari pengguna.
+
+Menghitung luas lingkaran menggunakan rumus:
+
+Luas = π × r × r
+
+Menghitung keliling lingkaran menggunakan rumus:
+
+Keliling = 2 × π × r
+
+Menampilkan hasil perhitungan ke layar.
+
+PENJELASAN KODE:
+
+Scanner input = new Scanner(System.in);
+→ Mengambil input dari pengguna melalui keyboard.
+
+double r = input.nextDouble();
+→ Menyimpan nilai jari-jari yang diinput.
+
+Math.PI
+→ Nilai konstanta π (3.141592653589793).
+
+System.out.println()
+→ Menampilkan teks atau hasil perhitungan ke layar.
